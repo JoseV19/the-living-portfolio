@@ -18,7 +18,6 @@ import {
   Sparkles,
 } from "lucide-react";
 import ParticleField from "@/components/landing/ParticleField";
-import LiveTerminal from "@/components/landing/LiveTerminal";
 import TechMarquee from "@/components/landing/TechMarquee";
 import AnimatedCounter from "@/components/landing/AnimatedCounter";
 import ScrollReveal from "@/components/landing/ScrollReveal";
@@ -279,28 +278,6 @@ export default function LandingPage() {
           TECH MARQUEE — infinite scroll
          ══════════════════════════════════════════════════════ */}
       <TechMarquee />
-
-      <div className="glow-line-animated mx-auto max-w-2xl" />
-
-      {/* ══════════════════════════════════════════════════════
-          LIVE TERMINAL — animated sync demo
-         ══════════════════════════════════════════════════════ */}
-      <section className="mx-auto max-w-3xl px-6 py-24">
-        <ScrollReveal>
-          <p className="mb-3 text-center font-mono text-xs uppercase tracking-widest text-neon-blue">
-            How analysis works
-          </p>
-          <h2 className="mb-4 text-center text-3xl font-bold text-foreground sm:text-4xl">
-            You <span className="text-gradient-landing">connect a repo</span>. AI reads your codebase.
-          </h2>
-          <p className="mb-12 text-center text-muted">
-            Here&apos;s what happens when you add a repo to your onboarding workspace.
-          </p>
-        </ScrollReveal>
-        <ScrollReveal delay={200}>
-          <LiveTerminal />
-        </ScrollReveal>
-      </section>
 
       <div className="glow-line-animated mx-auto max-w-2xl" />
 
